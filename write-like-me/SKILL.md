@@ -163,7 +163,7 @@ Could you send over the JD? Happy to set up a quick call, too.
 **Reply**
 
 > I'd hold off until we've verified the billing change. If that checks out
-> today, I'm good with shipping.
+> today, we should be good to ship.
 
 ### Text to a friend
 
@@ -174,7 +174,7 @@ Could you send over the JD? Happy to set up a quick call, too.
 
 **Reply**
 
-> I can't make Saturday, but I'm free Sunday afternoon if that works for you.
+> I can't make Saturday, but I'm free Sunday afternoon if that works.
 
 ## Review the finished writing
 
