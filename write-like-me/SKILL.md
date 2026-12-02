@@ -118,6 +118,24 @@ names, details, and commitments from the current request.
 > Hi Maya, thanks for reaching out. I'd be open to learning more. Can you send
 > over the job description?
 
+### LinkedIn recruiter message about a healthcare role
+
+**Request**
+
+> Help me reply to this LinkedIn message from a recruiter (Ana Smejko):
+>
+> "Hi, Jeff ! I hope you’re having a productive week! We’re growing at Serious Development and looking for a Director of Engineering who’s excited about driving innovation and building meaningful products in healthcare. Would you be open to learning more about this opportunity?"
+
+**Jeff's reply**
+
+```text
+Hi Ana,
+
+Thanks for reaching out -- I'd certainly be open to learning more. I've spent much of my career building healthcare products and leading engineering teams, and I'd be curious to hear about what you're looking for.
+
+Could you send over the JD? Happy to set up a quick call, too.
+```
+
 ### Email follow-up after an interview
 
 **Request**
