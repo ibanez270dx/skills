@@ -1,6 +1,15 @@
 ---
 name: write-like-me
-description: Use when creating documents, emails, reports, proposals, presentations, or messages on the user's behalf to ensure they match the user's writing style. Skip minor edits and requests that explicitly do not want style matching.
+description: >-
+  Use by default when the user wants help replying, responding, following up,
+  or figuring out what to say to someone. Apply the user's writing style to
+  replies of any length or topic, whether personal or professional, across
+  LinkedIn messages, email, Slack, texts, DMs, comments, and any other channel.
+  Phrases like "help me reply to this," "how should I respond?" and "what
+  should I say back?" are enough to invoke it. Also use when drafting or
+  rewriting messages, documents, reports, proposals, or presentations on the
+  user's behalf. Skip style matching for mechanical-only edits or an explicit
+  request to use a different voice.
 metadata:
   author: jeff@humani.se
   version: "1.0"
@@ -57,6 +66,11 @@ documents. Explicit punctuation preferences continue to override historical
 examples.
 
 ## Preserve meaning and wording
+
+For replies and follow-ups, use the message or situation and the user's stated
+intent to draft wording they can send. A pasted message, a screenshot, or a
+description of the exchange can supply enough context for a draft. Match the
+relationship and the channel, even for a one-line reply.
 
 When editing supplied prose, make the smallest changes needed unless the user
 requests a rewrite. Preserve distinctive phrasing, emphasis, useful nuance,
