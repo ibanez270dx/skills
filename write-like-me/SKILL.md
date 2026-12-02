@@ -101,6 +101,63 @@ such as structure, sentence length, directness, detail, caveats, and sign-off;
 do not carry over old facts, identities, commitments, or confidential substance.
 Keep references internal unless the user asks to see them.
 
+## Example replies
+
+Use these sample drafts as guidance for tone, length, and structure. Take
+names, details, and commitments from the current request.
+
+### LinkedIn recruiter message
+
+**Request**
+
+> Maya reached out about a Director of Engineering role. Help me reply.
+> I'm open to learning more and want to see the job description first.
+
+**Reply**
+
+> Hi Maya, thanks for reaching out. I'd be open to learning more. Can you send
+> over the job description?
+
+### Email follow-up after an interview
+
+**Request**
+
+> Help me follow up with Alex after last week's interview. I'm still interested
+> and want to ask about next steps.
+
+**Reply**
+
+> Hi Alex,
+>
+> I wanted to follow up on our conversation last week. I'm still interested in
+> the role. Do you have a sense of what the next step would be?
+>
+> Thanks,\
+> Jeff
+
+### Slack reply about a release
+
+**Request**
+
+> Someone asked if we can ship today. What should I say back? I want to wait
+> until we've checked that the billing change works.
+
+**Reply**
+
+> I'd hold off until we've verified the billing change. If that checks out
+> today, I'm good with shipping.
+
+### Text to a friend
+
+**Request**
+
+> How should I respond? My friend asked if I'm free Saturday. Sunday afternoon
+> works for me.
+
+**Reply**
+
+> I can't make Saturday, but I'm free Sunday afternoon if that works for you.
+
 ## Review the finished writing
 
 Before delivering the artifact, check:
